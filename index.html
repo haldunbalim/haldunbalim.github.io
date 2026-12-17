@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=1795716734">
+<link rel="stylesheet" href="/assets/css/style.css?v=1797529938">
 
 </head><body>
 <main class="page">
@@ -38,12 +38,16 @@ X</a></nav>
     <h2>Recent News</h2>
     <div class="news">
       <div class="news-item">
+        <span class="news-date">Dec 2026</span>
+        <span class="news-text"><a href="https://zoewu.com/STEER/">STEER</a> and VALP were accepted to <strong>ICLR 2027</strong>!</span>
+      </div>
+      <div class="news-item">
         <span class="news-date">Oct 2026</span>
         <span class="news-text"><a href="https://haldunbalim.github.io/GTPlanning/">Generative Trajectory Planning (GTP)</a> will appear at <strong>NeurIPS 2026</strong>! Paper, code and models are out.</span>
       </div>
       <div class="news-item">
         <span class="news-date">Oct 2026</span>
-        <span class="news-text">Two papers under review at <strong>ICLR 2027</strong>: <a href="https://zoewu.com/STEER/">STEER</a>, replica-exchange sampling for diverse low-temperature diffusion, with Zoe Wu and Yilun Du; and VALP, planning with value-aware learned goals for hierarchical RL, with Okan Araz and Na Li.</span>
+        <span class="news-text">Two papers submitted to <strong>ICLR 2027</strong>: <a href="https://zoewu.com/STEER/">STEER</a>, replica-exchange sampling for diverse low-temperature diffusion, with Zoe Wu and Yilun Du; and VALP, planning with value-aware learned goals for hierarchical RL, with Okan Araz and Na Li.</span>
       </div>
       <div class="news-item">
         <span class="news-date">Jul 2026</span>
@@ -307,7 +311,7 @@ X</a></nav>
 </div></div>
       <div class="pub-text"><span class="papertitle">Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning</span><br>
         Okan Araz*, <strong>Haldun Balim*</strong>, <a href="https://nali.seas.harvard.edu">Na Li</a><br>
-        <em>ICLR</em>, 2027 <span class="status">(under review)</span><br>
+        <em>ICLR</em>, 2027 <span class="status">(accepted)</span><br>
         
       </div>
     </div>
@@ -340,7 +344,7 @@ X</a></nav>
 </div></div>
       <div class="pub-text"><a class="papertitle" href="https://zoewu.com/STEER/">Diverse Low-Temperature Diffusion Sampling through Replica Exchange</a><br>
         <a href="https://zoewu.com">Zoe Wu</a>, <strong>Haldun Balim</strong>, <a href="https://yilundu.github.io">Yilun Du</a><br>
-        <em>ICLR</em>, 2027 <span class="status">(under review)</span><br>
+        <em>ICLR</em>, 2027 <span class="status">(accepted)</span><br>
         <button type="button" class="linklike" aria-expanded="false" aria-controls="abs-steer">abstract</button> / 
         <a href="https://zoewu.com/STEER/">project page</a> / <a href="https://github.com/zoewuez/STEER">code</a>
         <div class="abstract" id="abs-steer" hidden><div class="tldr"><strong>TL;DR</strong> Several diffusion chains at different sharpening strengths swap samples via energy-based acceptance, giving verifier-free sampling that is both sharp and diverse; it raises success on Robomimic manipulation with the same diffusion policy.</div><div class="abstract-body">Diffusion models achieve strong generative performance across domains. However, achieving high sample quality under hard physical and dynamical constraints, as in protein design and robotic manipulation, remains difficult. Existing inference-time methods either require a costly or unavailable verifier, or avoid a verifier at the cost of reduced diversity. To relieve this tension, we introduce Score Tempering with Exchange between Exploratory Replicas (STEER), a verifier-free inference-time method that replaces single-chain sharpening with global search using multiple diffusion chains. During sampling, neighboring chains, each at different sharpening strengths, exchange particles according to an energy-based acceptance rate, propagating exploration to outputted samples. Across a diverse range of domains, from synthetic multimodal distributions to image generation, STEER achieves a better fidelity-diversity trade-off and improves success rates on continuous-control tasks in both verifier-based and verifier-free settings. Our findings suggest that effective diffusion tempering requires going beyond local updates to population-based global search that enhance fidelity and diversity.</div>
