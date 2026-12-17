@@ -174,7 +174,6 @@
   authors: [Okan Araz*, Haldun Balim*, Na Li]
   venue: ICLR
   year: 2027
-  status: accepted
   selected: true
   media:
     - {video: /assets/media/valp/antmaze.mp4, label: AntMaze}
@@ -187,7 +186,6 @@
   authors: [Zoe Wu, Haldun Balim, Yilun Du]
   venue: ICLR
   year: 2027
-  status: accepted
   selected: true
   media:
     - {video: /assets/media/steer/lift.mp4, label: Lift}
