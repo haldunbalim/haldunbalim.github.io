@@ -171,15 +171,38 @@
 
 - id: valp
   title: Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning
-  authors: [Okan Araz*, Haldun Balim*, Na Li]
+  authors: [M. Okan Araz*, Haldun Balim*, Na Li]
   venue: ICLR
   year: 2027
   selected: true
+  media_cols: 3
   media:
-    - {video: /assets/media/valp/antmaze.mp4, label: AntMaze}
-    - {video: /assets/media/valp/antpush.mp4, label: AntPush}
-    - {video: /assets/media/valp/antfall.mp4, label: AntFall}
-    - {video: /assets/media/valp/antfourrooms.mp4, label: AntFourRooms}
+    - {video: /assets/media/valp/pusht.mp4, label: PushT}
+    - {video: /assets/media/valp/antmaze-showcase.mp4, label: AntMaze}
+    - {video: /assets/media/valp/antfall-showcase.mp4, label: AntFall}
+  links:
+    paper: https://arxiv.org/abs/2612.31641
+    project page: https://okanaraz.github.io/VALP/
+    code: https://github.com/okanaraz/VALP/tree/webpage
+    models: https://huggingface.co/okanaraz/VALP
+  tldr: >-
+    VALP learns value-aware latent goals for hierarchical reinforcement learning and uses a learned world model
+    to plan primitive actions toward those goals, without a separate learned low-level policy.
+  abstract: >-
+    Hierarchical reinforcement learning (HRL) decomposes long-horizon decision making across temporal scales,
+    with a high-level policy periodically specifying goals and a low-level controller realizing them through
+    primitive actions. Departing from the conventional use of learned goal-conditioned policies for low-level
+    control, we introduce Value-Aware Latent-Space Planning (VALP), a novel low-level policy-free framework
+    that combines reinforcement learning for strategic decision making with world model-based planning for
+    closed-loop control. VALP learns a compact, value-aware latent space that preserves task-relevant
+    information, in which a high-level policy specifies temporally extended abstract goals, while a
+    model-predictive planner directly synthesizes primitive actions by planning through a learned latent world
+    model toward these objectives. By coupling value-based representation learning and model-based planning,
+    VALP separates learning task-relevant objectives for long-horizon decision making from their realization
+    through short-horizon control. VALP significantly outperforms state-of-the-art HRL methods on long-horizon
+    control tasks. Our findings highlight the importance of a task-relevant communication interface for
+    hierarchical control and demonstrate how reinforcement learning for long-horizon decision making can be
+    effectively combined with world model-based control for goal realization.
 
 - id: steer
   title: Diverse Low-Temperature Diffusion Sampling through Replica Exchange
