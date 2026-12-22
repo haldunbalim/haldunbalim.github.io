@@ -177,6 +177,7 @@
   selected: true
   media_cols: 3
   media:
+    - {video: /assets/media/valp/concept.mp4, wide: true}
     - {video: /assets/media/valp/pusht.mp4, label: PushT}
     - {video: /assets/media/valp/antmaze-showcase.mp4, label: AntMaze}
     - {video: /assets/media/valp/antfall-showcase.mp4, label: AntFall}
