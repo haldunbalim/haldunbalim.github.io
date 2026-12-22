@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=1797539518">
+<link rel="stylesheet" href="/assets/css/style.css?v=1797956533">
 
 </head><body>
 <main class="page">
@@ -39,7 +39,7 @@ X</a></nav>
     <div class="news">
       <div class="news-item">
         <span class="news-date">Dec 2026</span>
-        <span class="news-text"><a href="https://zoewu.com/STEER/">STEER</a> and VALP were accepted to <strong>ICLR 2027</strong>!</span>
+        <span class="news-text"><a href="https://zoewu.com/STEER/">STEER</a> and <a href="https://okanaraz.github.io/VALP/">VALP</a> were accepted to <strong>ICLR 2027</strong>!</span>
       </div>
       <div class="news-item">
         <span class="news-date">Oct 2026</span>
@@ -47,7 +47,7 @@ X</a></nav>
       </div>
       <div class="news-item">
         <span class="news-date">Oct 2026</span>
-        <span class="news-text">Two papers submitted to <strong>ICLR 2027</strong>: <a href="https://zoewu.com/STEER/">STEER</a>, replica-exchange sampling for diverse low-temperature diffusion, with Zoe Wu and Yilun Du; and VALP, planning with value-aware learned goals for hierarchical RL, with Okan Araz and Na Li.</span>
+        <span class="news-text">Two papers submitted to <strong>ICLR 2027</strong>: <a href="https://zoewu.com/STEER/">STEER</a>, replica-exchange sampling for diverse low-temperature diffusion, with Zoe Wu and Yilun Du; and <a href="https://okanaraz.github.io/VALP/">VALP</a>, planning with value-aware learned goals for hierarchical RL, with Okan Araz and Na Li.</span>
       </div>
       <div class="news-item">
         <span class="news-date">Jul 2026</span>
@@ -283,36 +283,33 @@ X</a></nav>
       </div>
     </div>
     <div class="pub">
-      <div class="pub-img"><div class="media-grid" style="--cols: 2">
+      <div class="pub-img"><div class="media-grid" style="--cols: 3">
   <figure class="media-cell">
-    <img class="sizer" src="/assets/media/valp/antmaze.jpg" alt="" aria-hidden="true">
+    <img class="sizer" src="/assets/media/valp/pusht.jpg" alt="" aria-hidden="true">
     <video data-autoplay muted loop playsinline preload="none"
-           src="/assets/media/valp/antmaze.mp4" poster="/assets/media/valp/antmaze.jpg"
+           src="/assets/media/valp/pusht.mp4" poster="/assets/media/valp/pusht.jpg"
+           aria-label="PushT"></video><figcaption>PushT</figcaption>
+  </figure>
+  <figure class="media-cell">
+    <img class="sizer" src="/assets/media/valp/antmaze-showcase.jpg" alt="" aria-hidden="true">
+    <video data-autoplay muted loop playsinline preload="none"
+           src="/assets/media/valp/antmaze-showcase.mp4" poster="/assets/media/valp/antmaze-showcase.jpg"
            aria-label="AntMaze"></video><figcaption>AntMaze</figcaption>
   </figure>
   <figure class="media-cell">
-    <img class="sizer" src="/assets/media/valp/antpush.jpg" alt="" aria-hidden="true">
+    <img class="sizer" src="/assets/media/valp/antfall-showcase.jpg" alt="" aria-hidden="true">
     <video data-autoplay muted loop playsinline preload="none"
-           src="/assets/media/valp/antpush.mp4" poster="/assets/media/valp/antpush.jpg"
-           aria-label="AntPush"></video><figcaption>AntPush</figcaption>
-  </figure>
-  <figure class="media-cell">
-    <img class="sizer" src="/assets/media/valp/antfall.jpg" alt="" aria-hidden="true">
-    <video data-autoplay muted loop playsinline preload="none"
-           src="/assets/media/valp/antfall.mp4" poster="/assets/media/valp/antfall.jpg"
+           src="/assets/media/valp/antfall-showcase.mp4" poster="/assets/media/valp/antfall-showcase.jpg"
            aria-label="AntFall"></video><figcaption>AntFall</figcaption>
   </figure>
-  <figure class="media-cell">
-    <img class="sizer" src="/assets/media/valp/antfourrooms.jpg" alt="" aria-hidden="true">
-    <video data-autoplay muted loop playsinline preload="none"
-           src="/assets/media/valp/antfourrooms.mp4" poster="/assets/media/valp/antfourrooms.jpg"
-           aria-label="AntFourRooms"></video><figcaption>AntFourRooms</figcaption>
-  </figure>
 </div></div>
-      <div class="pub-text"><span class="papertitle">Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning</span><br>
-        Okan Araz*, <strong>Haldun Balim*</strong>, <a href="https://nali.seas.harvard.edu">Na Li</a><br>
+      <div class="pub-text"><a class="papertitle" href="https://arxiv.org/abs/2612.31641">Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning</a><br>
+        <a href="https://okanaraz.github.io/">M. Okan Araz</a>*, <strong>Haldun Balim*</strong>, <a href="https://nali.seas.harvard.edu">Na Li</a><br>
         <em>ICLR</em>, 2027<br>
-        
+        <button type="button" class="linklike" aria-expanded="false" aria-controls="abs-valp">abstract</button> / 
+        <a href="https://arxiv.org/abs/2612.31641">paper</a> / <a href="https://okanaraz.github.io/VALP/">project page</a> / <a href="https://github.com/okanaraz/VALP/tree/webpage">code</a> / <a href="https://huggingface.co/okanaraz/VALP">models</a>
+        <div class="abstract" id="abs-valp" hidden><div class="tldr"><strong>TL;DR</strong> VALP learns value-aware latent goals for hierarchical reinforcement learning and uses a learned world model to plan primitive actions toward those goals, without a separate learned low-level policy.</div><div class="abstract-body">Hierarchical reinforcement learning (HRL) decomposes long-horizon decision making across temporal scales, with a high-level policy periodically specifying goals and a low-level controller realizing them through primitive actions. Departing from the conventional use of learned goal-conditioned policies for low-level control, we introduce Value-Aware Latent-Space Planning (VALP), a novel low-level policy-free framework that combines reinforcement learning for strategic decision making with world model-based planning for closed-loop control. VALP learns a compact, value-aware latent space that preserves task-relevant information, in which a high-level policy specifies temporally extended abstract goals, while a model-predictive planner directly synthesizes primitive actions by planning through a learned latent world model toward these objectives. By coupling value-based representation learning and model-based planning, VALP separates learning task-relevant objectives for long-horizon decision making from their realization through short-horizon control. VALP significantly outperforms state-of-the-art HRL methods on long-horizon control tasks. Our findings highlight the importance of a task-relevant communication interface for hierarchical control and demonstrate how reinforcement learning for long-horizon decision making can be effectively combined with world model-based control for goal realization.</div>
+        </div>
       </div>
     </div>
     <div class="pub">
