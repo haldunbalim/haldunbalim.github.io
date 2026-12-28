@@ -50,12 +50,14 @@
   <section class="pubs" data-show="selected">
     {%- for pub in site.data.publications %}
     {%- assign first = pub.links | first %}
+    {%- comment %} The title opens the project page when the paper has one, else its first link. {% endcomment %}
+    {%- assign title_url = pub.links["project page"] | default: first[1] %}
     <div class="pub{% if pub.highlight %} highlight{% endif %}{% unless pub.selected %} not-selected{% endunless %}">
       <div class="pub-img">
         {%- include pub-media.html pub=pub -%}
       </div>
       <div class="pub-text">
-        {%- if first %}<a class="papertitle" href="{{ first[1] | relative_url }}">{{ pub.title }}</a>
+        {%- if title_url %}<a class="papertitle" href="{{ title_url | relative_url }}">{{ pub.title }}</a>
         {%- else %}<span class="papertitle">{{ pub.title }}</span>{% endif %}<br>
         {% include authors.html authors=pub.authors %}<br>
         {%- if pub.venue %}
